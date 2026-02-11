@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="6fc0755c-6424-4e21-ac6a-4032bed81bff" name="Changes" comment="Primer commit con los codigos fuentes sin compilar">
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Practica 1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Practica1.iml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,6 +52,9 @@
       <workItem from="1770744163479" duration="15000" />
       <workItem from="1770744186719" duration="3403000" />
       <workItem from="1770751687760" duration="1158000" />
+      <workItem from="1770754814636" duration="1421000" />
+      <workItem from="1770770214325" duration="34000" />
+      <workItem from="1770770277825" duration="319000" />
     </task>
     <task id="LOCAL-00001" summary="Primer commit con los codigos fuentes sin compilar">
       <created>1770746170549</created>
